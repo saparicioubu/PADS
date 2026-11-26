@@ -1,0 +1,33 @@
+mask,included_families,feasible_grid_fraction
+0,,1.0
+1,Physicochemical,0.31339357342305085
+2,Pollutant,0.8387012518578865
+3,Physicochemical;Pollutant,0.25502950852295697
+4,Technoeconomic,0.6623030951300054
+5,Physicochemical;Technoeconomic,0.24610543466769486
+6,Pollutant;Technoeconomic,0.29425190141852353
+7,Physicochemical;Pollutant;Technoeconomic,0.12029154047549455
+8,Human toxicity,0.9387565997723895
+9,Physicochemical;Human toxicity,0.31339357342305085
+10,Pollutant;Human toxicity,0.418119290302921
+11,Physicochemical;Pollutant;Human toxicity,0.12159750250309388
+12,Technoeconomic;Human toxicity,0.6623030951300054
+13,Physicochemical;Technoeconomic;Human toxicity,0.24610543466769486
+14,Pollutant;Technoeconomic;Human toxicity,0.1827724951959254
+15,Physicochemical;Pollutant;Technoeconomic;Human toxicity,0.05712651040727359
+16,Environmental,0.5426583168015124
+17,Physicochemical;Environmental,0.24478703490649933
+18,Pollutant;Environmental,0.13649790735132245
+19,Physicochemical;Pollutant;Environmental,0.08570842221130466
+20,Technoeconomic;Environmental,0.4485419866791873
+21,Physicochemical;Technoeconomic;Environmental,0.18095658609088253
+22,Pollutant;Technoeconomic;Environmental,0.0457708596339575
+23,Physicochemical;Pollutant;Technoeconomic;Environmental,0.023078214687719603
+24,Human toxicity;Environmental,0.5426583168015124
+25,Physicochemical;Human toxicity;Environmental,0.24478703490649933
+26,Pollutant;Human toxicity;Environmental,0.13115590077176137
+27,Physicochemical;Pollutant;Human toxicity;Environmental,0.08394226404064652
+28,Technoeconomic;Human toxicity;Environmental,0.4485419866791873
+29,Physicochemical;Technoeconomic;Human toxicity;Environmental,0.18095658609088253
+30,Pollutant;Technoeconomic;Human toxicity;Environmental,0.04562160683080329
+31,Physicochemical;Pollutant;Technoeconomic;Human toxicity;Environmental,0.022928961884565394

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or its generated data, please cite the accompanying article and this repository."
+title: "Property-induced attractors in chemical space: a mathematical theory of functional materials discovery: computational reproduction"
+type: software
+authors:
+  - family-names: Aparicio
+    given-names: Santiago
+    affiliation: University of Burgos
+keywords:
+  - deep eutectic solvents
+  - inverse design
+  - functional chemical space
+  - attractor phase diagrams
+  - stochastic feasibility
+  - extinction scaling
+  - water remediation
+abstract: "Reproducible analytical and numerical examples for the theory of existence, accessibility, organisation and robustness of functional chemical space."

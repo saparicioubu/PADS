@@ -1,0 +1,5 @@
+formulation,ratio,eta_mPa_s,reported_eta_spread,density_g_mL,reported_density_spread,surface_tension_mN_m,reported_surface_tension_spread,predicted_density_g_mL,source_DOI
+Men:Bor,7:3,128.07,0.24,0.9152,0.0005,29.04,0.03,1.1116,10.3390/molecules26061801
+Men:Cam,3:2,19.23,0.01,0.9178,0.0001,29.41,0.08,1.1063,10.3390/molecules26061801
+Thy:Bor,7:3,45.63,0.2,0.9716,0.0001,31.75,0.01,1.15,10.3390/molecules26061801
+Thy:Cam,1:1,21.1,0.02,0.9675,0.0001,30.35,0.06,1.135,10.3390/molecules26061801
